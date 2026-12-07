@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Storm File guides and tools</title>
+    <link>https://spartan3055.github.io/snow-service-log/</link>
+    <description>Free snow and ice service log and guides for solo and side-gig plow operators.</description>
+    <language>en-us</language>
+    <atom:link href="https://spartan3055.github.io/snow-service-log/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Snow plow service log (free, offline) | Storm File</title>
+      <link>https://spartan3055.github.io/snow-service-log/log/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/snow-service-log/log/</guid>
+      <description>Add properties, tap Arrive and Depart, log depth, salt, and photos. Data stays in your browser and works offline.</description>
+      <pubDate>Thu, 19 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/snow-service-log/img/log-pinterest-1000x1500.png" type="image/png" length="568227"/>
+      <media:content url="https://spartan3055.github.io/snow-service-log/img/log-pinterest-1000x1500.png" medium="image" type="image/png"/>
+    </item>
+    <item>
+      <title>How to document snow removal for slip-and-fall claims | Storm File</title>
+      <link>https://spartan3055.github.io/snow-service-log/guides/how-to-document-snow-removal-for-slip-and-fall-claims/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/snow-service-log/guides/how-to-document-snow-removal-for-slip-and-fall-claims/</guid>
+      <description>What SIMA says belongs in a snow service log, what to leave out, and how to keep a timestamped visit record.</description>
+      <pubDate>Thu, 19 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/snow-service-log/img/claims-pinterest-1000x1500.png" type="image/png" length="636508"/>
+      <media:content url="https://spartan3055.github.io/snow-service-log/img/claims-pinterest-1000x1500.png" medium="image" type="image/png"/>
+    </item>
+    <item>
+      <title>Snow plow service log template | Storm File</title>
+      <link>https://spartan3055.github.io/snow-service-log/guides/snow-plow-service-log-template/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/snow-service-log/guides/snow-plow-service-log-template/</guid>
+      <description>Field list for a snow plow service log: arrival, departure, depth, materials, weather source, and photos. Free digital log and a paper kit.</description>
+      <pubDate>Thu, 19 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/snow-service-log/img/log-pinterest-1000x1500.png" type="image/png" length="568227"/>
+      <media:content url="https://spartan3055.github.io/snow-service-log/img/log-pinterest-1000x1500.png" medium="image" type="image/png"/>
+    </item>
+    <item>
+      <title>How to price residential snow removal | Storm File</title>
+      <link>https://spartan3055.github.io/snow-service-log/guides/how-to-price-residential-snow-removal/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/snow-service-log/guides/how-to-price-residential-snow-removal/</guid>
+      <description>Build a per-push price from your costs, then stress-test a seasonal contract. HomeGuide consumer ranges cited for context only.</description>
+      <pubDate>Thu, 19 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/snow-service-log/img/pricing-pinterest-1000x1500.png" type="image/png" length="489543"/>
+      <media:content url="https://spartan3055.github.io/snow-service-log/img/pricing-pinterest-1000x1500.png" medium="image" type="image/png"/>
+    </item>
+  </channel>
+</rss>
