@@ -568,6 +568,7 @@
       '<aside class="disclaimer" role="note"><strong>About this report</strong><p>This is a record kept by the operator in a web browser. It is not an official form, not legal advice, and not a guarantee of site conditions after service. Ice and snow can form after a visit. Photos and times come from this device and were not independently certified.</p></aside>' +
       (p.notes ? "<p><strong>Property notes:</strong> " + esc(p.notes) + "</p>" : "") +
       (blocks || "<p>No visits recorded.</p>") +
+      '<p class="report-credit">Generated free at <a href="https://spartan3055.github.io/snow-service-log/">spartan3055.github.io/snow-service-log/</a></p>' +
       "</div>"
     );
   }

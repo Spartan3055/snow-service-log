@@ -51,5 +51,14 @@
       <enclosure url="https://spartan3055.github.io/snow-service-log/img/contract-pinterest-1000x1500.png" type="image/png" length="225315"/>
       <media:content url="https://spartan3055.github.io/snow-service-log/img/contract-pinterest-1000x1500.png" medium="image" type="image/png"/>
     </item>
+    <item>
+      <title>How to keep a salt and deicer log: checklist for snow operators | Storm File</title>
+      <link>https://spartan3055.github.io/snow-service-log/guides/how-to-keep-a-salt-and-deicer-log/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/snow-service-log/guides/how-to-keep-a-salt-and-deicer-log/</guid>
+      <description>A free salt and deicer log checklist for snow removal operators: pavement temperature, materials and amounts, spreader calibration, and sample calculations.</description>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/snow-service-log/img/salt-pinterest-1000x1500.png" type="image/png" length="116971"/>
+      <media:content url="https://spartan3055.github.io/snow-service-log/img/salt-pinterest-1000x1500.png" medium="image" type="image/png"/>
+    </item>
   </channel>
 </rss>

@@ -245,3 +245,5 @@ label.field textarea{min-height:4.5rem;resize:vertical}
 .guide-table th,.guide-table td{border:1px solid #c9d3dc;padding:.5rem .6rem;text-align:left;vertical-align:top}
 .guide-table th{background:#e6edf3;color:#1e3148}
 .faq h3{margin-bottom:.3rem}
+.source-list{overflow-wrap:anywhere}
+.report-credit{margin-top:1.5rem;padding-top:.6rem;border-top:1px solid #c5ced6;font-size:.8rem;color:#3a4a5a}
